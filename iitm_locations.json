@@ -1,0 +1,2900 @@
+[
+  {
+    "id": 1,
+    "name": "Ganga - Jamuna",
+    "category": "campus_place",
+    "latitude": 12.9865619,
+    "longitude": 80.2385165
+  },
+  {
+    "id": 2,
+    "name": "Peeliamman Temple",
+    "category": "place_of_worship",
+    "latitude": 12.9933852,
+    "longitude": 80.2373556
+  },
+  {
+    "id": 3,
+    "name": "Temple",
+    "category": "place_of_worship",
+    "latitude": 12.9871921,
+    "longitude": 80.2342045
+  },
+  {
+    "id": 4,
+    "name": "Applied Chemistry",
+    "category": "university",
+    "latitude": 12.9879789,
+    "longitude": 80.2321438
+  },
+  {
+    "id": 5,
+    "name": "Computer Sciences",
+    "category": "university",
+    "latitude": 12.9894525,
+    "longitude": 80.2293702
+  },
+  {
+    "id": 6,
+    "name": "Structural Lab",
+    "category": "university",
+    "latitude": 12.9898232,
+    "longitude": 80.2282961
+  },
+  {
+    "id": 7,
+    "name": "Department of Engineering Design",
+    "category": "university",
+    "latitude": 12.9896085,
+    "longitude": 80.2265644
+  },
+  {
+    "id": 8,
+    "name": "Department of Biotechnology",
+    "category": "university",
+    "latitude": 12.9893767,
+    "longitude": 80.2275498
+  },
+  {
+    "id": 9,
+    "name": "Comptech",
+    "category": "university",
+    "latitude": 12.9920714,
+    "longitude": 80.2279526
+  },
+  {
+    "id": 10,
+    "name": "Machine Design Lab",
+    "category": "university",
+    "latitude": 12.9919249,
+    "longitude": 80.2267436
+  },
+  {
+    "id": 11,
+    "name": "Two wheeler parking shed",
+    "category": "parking",
+    "latitude": 12.9893138,
+    "longitude": 80.2307831
+  },
+  {
+    "id": 12,
+    "name": "Taramani Guest House",
+    "category": "campus_place",
+    "latitude": 12.9867147,
+    "longitude": 80.2332146
+  },
+  {
+    "id": 13,
+    "name": "Himalaya Mess",
+    "category": "campus_place",
+    "latitude": 12.9865599,
+    "longitude": 80.2353872
+  },
+  {
+    "id": 14,
+    "name": "State Bank of India",
+    "category": "atm",
+    "latitude": 12.9864212,
+    "longitude": 80.2345589
+  },
+  {
+    "id": 15,
+    "name": "ICICI Bank",
+    "category": "atm",
+    "latitude": 12.9871846,
+    "longitude": 80.2375224
+  },
+  {
+    "id": 16,
+    "name": "Centre of Excellence in Wireless Technology",
+    "category": "research",
+    "latitude": 12.9909554,
+    "longitude": 80.2424547
+  },
+  {
+    "id": 17,
+    "name": "Ginger Hotel",
+    "category": "campus_place",
+    "latitude": 12.990989,
+    "longitude": 80.242128
+  },
+  {
+    "id": 18,
+    "name": "Reliance Telecom Center of Excellence",
+    "category": "telecommunication",
+    "latitude": 12.9909491,
+    "longitude": 80.2426261
+  },
+  {
+    "id": 19,
+    "name": "RP gate (IITM)",
+    "category": "campus_place",
+    "latitude": 12.9901392,
+    "longitude": 80.2416166
+  },
+  {
+    "id": 20,
+    "name": "IITM-RP Food Court",
+    "category": "food_court",
+    "latitude": 12.990388,
+    "longitude": 80.2427276
+  },
+  {
+    "id": 21,
+    "name": "Gas Agency",
+    "category": "campus_place",
+    "latitude": 12.9967207,
+    "longitude": 80.2409498
+  },
+  {
+    "id": 22,
+    "name": "Environmental and Water Resources Engineering",
+    "category": "university",
+    "latitude": 12.9909298,
+    "longitude": 80.2275431
+  },
+  {
+    "id": 23,
+    "name": "IIT Madras Stadium (Manohar C Watsa Stadium)",
+    "category": "campus_place",
+    "latitude": 12.9918271,
+    "longitude": 80.2366998
+  },
+  {
+    "id": 24,
+    "name": "Velachery SABA Hospital",
+    "category": "hospital",
+    "latitude": 12.9862735,
+    "longitude": 80.2298924
+  },
+  {
+    "id": 25,
+    "name": "Taramani Gate",
+    "category": "campus_place",
+    "latitude": 12.9843449,
+    "longitude": 80.2387885
+  },
+  {
+    "id": 26,
+    "name": "Kanagam Gate",
+    "category": "campus_place",
+    "latitude": 12.9865939,
+    "longitude": 80.2407284
+  },
+  {
+    "id": 27,
+    "name": "Chicken Stall",
+    "category": "campus_place",
+    "latitude": 12.9860157,
+    "longitude": 80.2279793
+  },
+  {
+    "id": 28,
+    "name": "New Anandha Vegetable Mart",
+    "category": "campus_place",
+    "latitude": 12.9857825,
+    "longitude": 80.2284661
+  },
+  {
+    "id": 29,
+    "name": "Gandhi Pharmacy",
+    "category": "pharmacy",
+    "latitude": 12.9857194,
+    "longitude": 80.2291961
+  },
+  {
+    "id": 30,
+    "name": "Canara Bank",
+    "category": "atm",
+    "latitude": 12.9857819,
+    "longitude": 80.2292384
+  },
+  {
+    "id": 31,
+    "name": "Vanavani Matriculation School",
+    "category": "school",
+    "latitude": 12.9985779,
+    "longitude": 80.2385395
+  },
+  {
+    "id": 32,
+    "name": "Vanavani School Playground",
+    "category": "campus_place",
+    "latitude": 12.9978304,
+    "longitude": 80.2381962
+  },
+  {
+    "id": 33,
+    "name": "G6 Block",
+    "category": "residential",
+    "latitude": 12.9985465,
+    "longitude": 80.2375364
+  },
+  {
+    "id": 34,
+    "name": "IITM shopping store - Electronics",
+    "category": "campus_place",
+    "latitude": 12.9969444,
+    "longitude": 80.240711
+  },
+  {
+    "id": 35,
+    "name": "IITM Shopping Complex",
+    "category": "campus_place",
+    "latitude": 12.9969212,
+    "longitude": 80.2406011
+  },
+  {
+    "id": 36,
+    "name": "Ambika Retail",
+    "category": "campus_place",
+    "latitude": 12.9969608,
+    "longitude": 80.2405136
+  },
+  {
+    "id": 37,
+    "name": "Beauty Parlour",
+    "category": "campus_place",
+    "latitude": 12.9968596,
+    "longitude": 80.2404707
+  },
+  {
+    "id": 38,
+    "name": "Andavar Vegetables and Fruits Shop",
+    "category": "campus_place",
+    "latitude": 12.9969569,
+    "longitude": 80.2407027
+  },
+  {
+    "id": 39,
+    "name": "Aerospace Engineering",
+    "category": "university",
+    "latitude": 12.9917422,
+    "longitude": 80.2286922
+  },
+  {
+    "id": 40,
+    "name": "Appolo Pharmacy",
+    "category": "pharmacy",
+    "latitude": 12.9861154,
+    "longitude": 80.2274512
+  },
+  {
+    "id": 41,
+    "name": "Balan Tea",
+    "category": "restaurant",
+    "latitude": 12.9853716,
+    "longitude": 80.2312088
+  },
+  {
+    "id": 42,
+    "name": "Seva Nagar Velachery",
+    "category": "campus_place",
+    "latitude": 12.9864108,
+    "longitude": 80.2293212
+  },
+  {
+    "id": 43,
+    "name": "Sony Nagar",
+    "category": "campus_place",
+    "latitude": 12.9865105,
+    "longitude": 80.2279906
+  },
+  {
+    "id": 44,
+    "name": "New Colony",
+    "category": "campus_place",
+    "latitude": 12.9827099,
+    "longitude": 80.2322973
+  },
+  {
+    "id": 45,
+    "name": "Ironing",
+    "category": "campus_place",
+    "latitude": 12.9856589,
+    "longitude": 80.2296593
+  },
+  {
+    "id": 46,
+    "name": "Arulmighu Shri Mahamari Bhavani Amman Aalayam",
+    "category": "place_of_worship",
+    "latitude": 12.9827747,
+    "longitude": 80.2347321
+  },
+  {
+    "id": 47,
+    "name": "Bakery",
+    "category": "campus_place",
+    "latitude": 12.9969551,
+    "longitude": 80.2406466
+  },
+  {
+    "id": 48,
+    "name": "Coffee Shop",
+    "category": "cafe",
+    "latitude": 12.9969533,
+    "longitude": 80.2405831
+  },
+  {
+    "id": 49,
+    "name": "Hair Dresser",
+    "category": "campus_place",
+    "latitude": 12.9968586,
+    "longitude": 80.240442
+  },
+  {
+    "id": 50,
+    "name": "IceCream Parlour",
+    "category": "ice_cream",
+    "latitude": 12.9968593,
+    "longitude": 80.2405386
+  },
+  {
+    "id": 51,
+    "name": "Raja Stores",
+    "category": "campus_place",
+    "latitude": 12.9969526,
+    "longitude": 80.2405195
+  },
+  {
+    "id": 52,
+    "name": "Taylor",
+    "category": "campus_place",
+    "latitude": 12.9968575,
+    "longitude": 80.2405059
+  },
+  {
+    "id": 53,
+    "name": "Two wheeler parking",
+    "category": "parking",
+    "latitude": 12.9892093,
+    "longitude": 80.2306145
+  },
+  {
+    "id": 54,
+    "name": "Department of Electrical Engineering;Electrical Engineering Department",
+    "category": "university",
+    "latitude": 12.9887139,
+    "longitude": 80.2306876
+  },
+  {
+    "id": 55,
+    "name": "Sri Ayyanaar Store",
+    "category": "campus_place",
+    "latitude": 12.9856682,
+    "longitude": 80.2307424
+  },
+  {
+    "id": 56,
+    "name": "Raja Xerox",
+    "category": "campus_place",
+    "latitude": 12.9852747,
+    "longitude": 80.2317187
+  },
+  {
+    "id": 57,
+    "name": "Corner Shop",
+    "category": "campus_place",
+    "latitude": 12.9851109,
+    "longitude": 80.2319505
+  },
+  {
+    "id": 58,
+    "name": "Style Beuty Parlour",
+    "category": "campus_place",
+    "latitude": 12.9864271,
+    "longitude": 80.2292345
+  },
+  {
+    "id": 59,
+    "name": "The Mechanic (Two Wheeler )",
+    "category": "campus_place",
+    "latitude": 12.9880535,
+    "longitude": 80.2412438
+  },
+  {
+    "id": 60,
+    "name": "ARK Hospital",
+    "category": "hospital",
+    "latitude": 12.9856999,
+    "longitude": 80.2293536
+  },
+  {
+    "id": 61,
+    "name": "Odd Man Out",
+    "category": "campus_place",
+    "latitude": 12.9857012,
+    "longitude": 80.2292678
+  },
+  {
+    "id": 62,
+    "name": "Singapore Shoppe",
+    "category": "campus_place",
+    "latitude": 12.9859103,
+    "longitude": 80.2277952
+  },
+  {
+    "id": 63,
+    "name": "Roys Music Academy",
+    "category": "arts_centre",
+    "latitude": 12.9859064,
+    "longitude": 80.2279012
+  },
+  {
+    "id": 64,
+    "name": "Ravees Bakery",
+    "category": "campus_place",
+    "latitude": 12.9858946,
+    "longitude": 80.2279589
+  },
+  {
+    "id": 65,
+    "name": "99",
+    "category": "campus_place",
+    "latitude": 12.9857757,
+    "longitude": 80.2284236
+  },
+  {
+    "id": 66,
+    "name": "Kanaka Traders",
+    "category": "campus_place",
+    "latitude": 12.9857692,
+    "longitude": 80.228443
+  },
+  {
+    "id": 67,
+    "name": "P. Puran Chand Jain Jewellery",
+    "category": "campus_place",
+    "latitude": 12.98576,
+    "longitude": 80.2285
+  },
+  {
+    "id": 68,
+    "name": "Manogaran Typewriting Institute",
+    "category": "educational_institution",
+    "latitude": 12.9854425,
+    "longitude": 80.2276665
+  },
+  {
+    "id": 69,
+    "name": "Taramani Guest House",
+    "category": "campus_place",
+    "latitude": 12.9866789,
+    "longitude": 80.2333649
+  },
+  {
+    "id": 70,
+    "name": "Campus cafe",
+    "category": "campus_place",
+    "latitude": 12.9909124,
+    "longitude": 80.2301226
+  },
+  {
+    "id": 71,
+    "name": "Velachery PHC",
+    "category": "campus_place",
+    "latitude": 12.9863165,
+    "longitude": 80.2299051
+  },
+  {
+    "id": 72,
+    "name": "Materials Processing",
+    "category": "yes",
+    "latitude": 12.991276,
+    "longitude": 80.229587
+  },
+  {
+    "id": 73,
+    "name": "Helxyon Healthcare",
+    "category": "company",
+    "latitude": 12.9911741,
+    "longitude": 80.2420297
+  },
+  {
+    "id": 74,
+    "name": "Alumni Affairs Office",
+    "category": "Alumni Affairs",
+    "latitude": 12.9870923,
+    "longitude": 80.2375622
+  },
+  {
+    "id": 75,
+    "name": "Photocopy shop",
+    "category": "campus_place",
+    "latitude": 12.9905001,
+    "longitude": 80.2349203
+  },
+  {
+    "id": 76,
+    "name": "Chemical Engineering",
+    "category": "university",
+    "latitude": 12.9912116,
+    "longitude": 80.2289448
+  },
+  {
+    "id": 77,
+    "name": "Metallurgy",
+    "category": "university",
+    "latitude": 12.9910148,
+    "longitude": 80.2292639
+  },
+  {
+    "id": 78,
+    "name": "Fluid Mechanics",
+    "category": "university",
+    "latitude": 12.9911803,
+    "longitude": 80.2286466
+  },
+  {
+    "id": 79,
+    "name": "Center for Innovation",
+    "category": "research",
+    "latitude": 12.9918773,
+    "longitude": 80.2308879
+  },
+  {
+    "id": 80,
+    "name": "USHA CAFE",
+    "category": "cafe",
+    "latitude": 12.9899719,
+    "longitude": 80.2340094
+  },
+  {
+    "id": 81,
+    "name": "Heritage Centre",
+    "category": "campus_place",
+    "latitude": 12.9907828,
+    "longitude": 80.232921
+  },
+  {
+    "id": 82,
+    "name": "Laundry Bus IITM",
+    "category": "campus_place",
+    "latitude": 12.9856779,
+    "longitude": 80.2357507
+  },
+  {
+    "id": 83,
+    "name": "Isthara food court IIT chennai",
+    "category": "food_court",
+    "latitude": 12.9870999,
+    "longitude": 80.2360543
+  },
+  {
+    "id": 84,
+    "name": "Sri Sai Ram Andhra Snacks",
+    "category": "fast_food",
+    "latitude": 12.9842072,
+    "longitude": 80.2388565
+  },
+  {
+    "id": 85,
+    "name": "Sarkar Mobile",
+    "category": "campus_place",
+    "latitude": 12.9842087,
+    "longitude": 80.2388883
+  },
+  {
+    "id": 86,
+    "name": "HDFC Bank",
+    "category": "bank",
+    "latitude": 12.9863179,
+    "longitude": 80.2380805
+  },
+  {
+    "id": 87,
+    "name": "Himalaya Mess",
+    "category": "campus_place",
+    "latitude": 12.9864768,
+    "longitude": 80.235282
+  },
+  {
+    "id": 88,
+    "name": "Domino's",
+    "category": "fast_food",
+    "latitude": 12.9924255,
+    "longitude": 80.2306438
+  },
+  {
+    "id": 89,
+    "name": "New I.E. Lab",
+    "category": "research",
+    "latitude": 12.9884391,
+    "longitude": 80.2302471
+  },
+  {
+    "id": 90,
+    "name": "Adyar Avenue",
+    "category": "campus_place",
+    "latitude": 13.0009752,
+    "longitude": 80.2402804
+  },
+  {
+    "id": 91,
+    "name": "Delhi Avenue",
+    "category": "campus_place",
+    "latitude": 12.9979186,
+    "longitude": 80.2379376
+  },
+  {
+    "id": 92,
+    "name": "2nd Cross",
+    "category": "campus_place",
+    "latitude": 12.9939834,
+    "longitude": 80.2356696
+  },
+  {
+    "id": 93,
+    "name": "Hostel Avenue",
+    "category": "campus_place",
+    "latitude": 12.9885905,
+    "longitude": 80.2358278
+  },
+  {
+    "id": 94,
+    "name": "Banyan Avenue",
+    "category": "campus_place",
+    "latitude": 12.9982329,
+    "longitude": 80.2394266
+  },
+  {
+    "id": 95,
+    "name": "Indian Institute of Technology - Madras",
+    "category": "university",
+    "latitude": 12.9946848,
+    "longitude": 80.233383
+  },
+  {
+    "id": 96,
+    "name": "Guindy National Park",
+    "category": "campus_place",
+    "latitude": 12.9992197,
+    "longitude": 80.2280289
+  },
+  {
+    "id": 97,
+    "name": "Ambika street",
+    "category": "campus_place",
+    "latitude": 12.9846879,
+    "longitude": 80.2309072
+  },
+  {
+    "id": 98,
+    "name": "ThiruVedi Amman Koil Street",
+    "category": "campus_place",
+    "latitude": 12.9848992,
+    "longitude": 80.227645
+  },
+  {
+    "id": 99,
+    "name": "Ayodhya Colony",
+    "category": "campus_place",
+    "latitude": 12.9826698,
+    "longitude": 80.2306815
+  },
+  {
+    "id": 100,
+    "name": "Arangannal Street",
+    "category": "campus_place",
+    "latitude": 12.9828628,
+    "longitude": 80.2372292
+  },
+  {
+    "id": 101,
+    "name": "IC&SR Building",
+    "category": "university",
+    "latitude": 12.9918572,
+    "longitude": 80.2320911
+  },
+  {
+    "id": 102,
+    "name": "Secondary Block",
+    "category": "school",
+    "latitude": 12.993366,
+    "longitude": 80.2329523
+  },
+  {
+    "id": 103,
+    "name": "1st Cross Road",
+    "category": "campus_place",
+    "latitude": 12.9933061,
+    "longitude": 80.2345062
+  },
+  {
+    "id": 104,
+    "name": "Kendriya Vidyalaya IIT Chennai",
+    "category": "school",
+    "latitude": 12.9927689,
+    "longitude": 80.2329275
+  },
+  {
+    "id": 105,
+    "name": "Department of Managament Studies (DoMs)",
+    "category": "university",
+    "latitude": 12.9914692,
+    "longitude": 80.2346046
+  },
+  {
+    "id": 106,
+    "name": "Central Workshop",
+    "category": "university",
+    "latitude": 12.9916122,
+    "longitude": 80.2306168
+  },
+  {
+    "id": 107,
+    "name": "Chemplast Cricket Ground",
+    "category": "campus_place",
+    "latitude": 12.988242,
+    "longitude": 80.2263459
+  },
+  {
+    "id": 108,
+    "name": "Zigzag Road",
+    "category": "campus_place",
+    "latitude": 12.9975304,
+    "longitude": 80.2368508
+  },
+  {
+    "id": 109,
+    "name": "6th Cross",
+    "category": "campus_place",
+    "latitude": 12.9973711,
+    "longitude": 80.2390975
+  },
+  {
+    "id": 110,
+    "name": "2nd Link Road",
+    "category": "campus_place",
+    "latitude": 12.9954047,
+    "longitude": 80.2358554
+  },
+  {
+    "id": 111,
+    "name": "1st Link Road",
+    "category": "campus_place",
+    "latitude": 12.993961,
+    "longitude": 80.2351378
+  },
+  {
+    "id": 112,
+    "name": "8th Cross",
+    "category": "campus_place",
+    "latitude": 12.9960457,
+    "longitude": 80.2351771
+  },
+  {
+    "id": 113,
+    "name": "9th Cross",
+    "category": "campus_place",
+    "latitude": 12.9963304,
+    "longitude": 80.235548
+  },
+  {
+    "id": 114,
+    "name": "10th Cross",
+    "category": "campus_place",
+    "latitude": 12.9965672,
+    "longitude": 80.2357777
+  },
+  {
+    "id": 115,
+    "name": "4th Cross",
+    "category": "campus_place",
+    "latitude": 12.9952035,
+    "longitude": 80.2366065
+  },
+  {
+    "id": 116,
+    "name": "Road to IIT Madras Research Park Gate",
+    "category": "campus_place",
+    "latitude": 12.9883624,
+    "longitude": 80.2411255
+  },
+  {
+    "id": 117,
+    "name": "Vanavani Matriculation Higher Secondary School",
+    "category": "school",
+    "latitude": 12.9981742,
+    "longitude": 80.2384114
+  },
+  {
+    "id": 118,
+    "name": "7th Cross",
+    "category": "campus_place",
+    "latitude": 12.9945868,
+    "longitude": 80.2342458
+  },
+  {
+    "id": 119,
+    "name": "Metal forming",
+    "category": "yes",
+    "latitude": 12.9925676,
+    "longitude": 80.2311671
+  },
+  {
+    "id": 120,
+    "name": "IITM Hospital",
+    "category": "hospital",
+    "latitude": 12.993031,
+    "longitude": 80.2316115
+  },
+  {
+    "id": 121,
+    "name": "Kendriya Vidyalaya Sangathan Chennai Region",
+    "category": "yes",
+    "latitude": 12.9945583,
+    "longitude": 80.233138
+  },
+  {
+    "id": 122,
+    "name": "Playfield Avenue",
+    "category": "campus_place",
+    "latitude": 12.988665,
+    "longitude": 80.230542
+  },
+  {
+    "id": 123,
+    "name": "Aerospace Engineering road",
+    "category": "campus_place",
+    "latitude": 12.9915656,
+    "longitude": 80.2286501
+  },
+  {
+    "id": 124,
+    "name": "Sony Nagar 1st Street",
+    "category": "campus_place",
+    "latitude": 12.9864036,
+    "longitude": 80.2281916
+  },
+  {
+    "id": 125,
+    "name": "Sony Nagar 2nd Street",
+    "category": "campus_place",
+    "latitude": 12.9864291,
+    "longitude": 80.2277754
+  },
+  {
+    "id": 126,
+    "name": "SevaNagar 1st street",
+    "category": "campus_place",
+    "latitude": 12.9864054,
+    "longitude": 80.2297796
+  },
+  {
+    "id": 127,
+    "name": "ParasuRaman Street",
+    "category": "campus_place",
+    "latitude": 12.9863487,
+    "longitude": 80.2287481
+  },
+  {
+    "id": 128,
+    "name": "Kannabiran Street",
+    "category": "campus_place",
+    "latitude": 12.9863132,
+    "longitude": 80.2305461
+  },
+  {
+    "id": 129,
+    "name": "Mahalaxmi Street",
+    "category": "campus_place",
+    "latitude": 12.9862698,
+    "longitude": 80.2308246
+  },
+  {
+    "id": 130,
+    "name": "Gandhi Road to IIT Krishna Gate Road",
+    "category": "campus_place",
+    "latitude": 12.9853475,
+    "longitude": 80.2314117
+  },
+  {
+    "id": 131,
+    "name": "Raja Street",
+    "category": "campus_place",
+    "latitude": 12.9861798,
+    "longitude": 80.2313357
+  },
+  {
+    "id": 132,
+    "name": "Kokilam Street",
+    "category": "campus_place",
+    "latitude": 12.9838365,
+    "longitude": 80.2302212
+  },
+  {
+    "id": 133,
+    "name": "Vinayagar Street",
+    "category": "campus_place",
+    "latitude": 12.9841633,
+    "longitude": 80.2296841
+  },
+  {
+    "id": 134,
+    "name": "Thiruvalluvar Street",
+    "category": "campus_place",
+    "latitude": 12.984763,
+    "longitude": 80.229571
+  },
+  {
+    "id": 135,
+    "name": "Administration Building",
+    "category": "office",
+    "latitude": 12.9907903,
+    "longitude": 80.232926
+  },
+  {
+    "id": 136,
+    "name": "Sharav Road",
+    "category": "campus_place",
+    "latitude": 12.9901656,
+    "longitude": 80.2337907
+  },
+  {
+    "id": 137,
+    "name": "Thiruvallur Street",
+    "category": "campus_place",
+    "latitude": 12.9834891,
+    "longitude": 80.2375633
+  },
+  {
+    "id": 138,
+    "name": "Road to Krishna Gate",
+    "category": "campus_place",
+    "latitude": 12.9857077,
+    "longitude": 80.2346806
+  },
+  {
+    "id": 139,
+    "name": "Market Road",
+    "category": "campus_place",
+    "latitude": 12.9971387,
+    "longitude": 80.2407362
+  },
+  {
+    "id": 140,
+    "name": "1st Loop Road",
+    "category": "campus_place",
+    "latitude": 12.9966046,
+    "longitude": 80.2386572
+  },
+  {
+    "id": 141,
+    "name": "5th Cross",
+    "category": "campus_place",
+    "latitude": 12.9963796,
+    "longitude": 80.2375287
+  },
+  {
+    "id": 142,
+    "name": "12th Cross",
+    "category": "campus_place",
+    "latitude": 12.9983255,
+    "longitude": 80.2377119
+  },
+  {
+    "id": 143,
+    "name": "11th Cross",
+    "category": "campus_place",
+    "latitude": 12.9968064,
+    "longitude": 80.2360704
+  },
+  {
+    "id": 144,
+    "name": "3rd Cross",
+    "category": "campus_place",
+    "latitude": 12.9950744,
+    "longitude": 80.234969
+  },
+  {
+    "id": 145,
+    "name": "E-1",
+    "category": "yes",
+    "latitude": 12.9936594,
+    "longitude": 80.233697
+  },
+  {
+    "id": 146,
+    "name": "India Post - IITM Branch",
+    "category": "post_office",
+    "latitude": 12.993609,
+    "longitude": 80.2339528
+  },
+  {
+    "id": 147,
+    "name": "State Bank of India",
+    "category": "bank",
+    "latitude": 12.9931186,
+    "longitude": 80.2342827
+  },
+  {
+    "id": 148,
+    "name": "Bose-Einstein Guest House",
+    "category": "yes",
+    "latitude": 12.9926271,
+    "longitude": 80.2343362
+  },
+  {
+    "id": 149,
+    "name": "Vindhya Mess",
+    "category": "restaurant",
+    "latitude": 12.9904552,
+    "longitude": 80.2350752
+  },
+  {
+    "id": 150,
+    "name": "KV Grounds",
+    "category": "campus_place",
+    "latitude": 12.9924898,
+    "longitude": 80.2328876
+  },
+  {
+    "id": 151,
+    "name": "Oxidation Pond",
+    "category": "campus_place",
+    "latitude": 12.9908274,
+    "longitude": 80.2403937
+  },
+  {
+    "id": 152,
+    "name": "Oxidation Pond",
+    "category": "campus_place",
+    "latitude": 12.9890143,
+    "longitude": 80.2401114
+  },
+  {
+    "id": 153,
+    "name": "Students Activity Centre (SAC)",
+    "category": "university",
+    "latitude": 12.9893777,
+    "longitude": 80.2378341
+  },
+  {
+    "id": 154,
+    "name": "Himalaya Mess Rd",
+    "category": "campus_place",
+    "latitude": 12.9867751,
+    "longitude": 80.2360169
+  },
+  {
+    "id": 155,
+    "name": "Road to IITM RP gate",
+    "category": "campus_place",
+    "latitude": 12.9869226,
+    "longitude": 80.2397304
+  },
+  {
+    "id": 156,
+    "name": "Thiruvallur Street",
+    "category": "campus_place",
+    "latitude": 12.9826933,
+    "longitude": 80.2355587
+  },
+  {
+    "id": 157,
+    "name": "Hockey Ground",
+    "category": "campus_place",
+    "latitude": 12.9881652,
+    "longitude": 80.2285726
+  },
+  {
+    "id": 158,
+    "name": "Football Ground",
+    "category": "campus_place",
+    "latitude": 12.98811,
+    "longitude": 80.2273942
+  },
+  {
+    "id": 159,
+    "name": "Hostel Management Office",
+    "category": "yes",
+    "latitude": 12.9872418,
+    "longitude": 80.2375696
+  },
+  {
+    "id": 160,
+    "name": "Sarayu",
+    "category": "student_accommodation",
+    "latitude": 12.9908642,
+    "longitude": 80.2347655
+  },
+  {
+    "id": 161,
+    "name": "Department of Electrical & Electronics",
+    "category": "university",
+    "latitude": 12.9887073,
+    "longitude": 80.2307269
+  },
+  {
+    "id": 162,
+    "name": "Structutural Engineering Lab",
+    "category": "university",
+    "latitude": 12.9897759,
+    "longitude": 80.2283691
+  },
+  {
+    "id": 163,
+    "name": "New Academic Complex 2",
+    "category": "university",
+    "latitude": 12.9909076,
+    "longitude": 80.2277178
+  },
+  {
+    "id": 164,
+    "name": "Sophisticated Analytical Instruments Facility",
+    "category": "university",
+    "latitude": 12.9895156,
+    "longitude": 80.2315864
+  },
+  {
+    "id": 165,
+    "name": "Department of Chemistry",
+    "category": "university",
+    "latitude": 12.9879467,
+    "longitude": 80.2320871
+  },
+  {
+    "id": 166,
+    "name": "Aerospace engineering",
+    "category": "university",
+    "latitude": 12.9920004,
+    "longitude": 80.2280509
+  },
+  {
+    "id": 167,
+    "name": "Department of Ocean Engineering",
+    "category": "university",
+    "latitude": 12.9909178,
+    "longitude": 80.2267437
+  },
+  {
+    "id": 168,
+    "name": "Machine Design Lab",
+    "category": "university",
+    "latitude": 12.9919781,
+    "longitude": 80.226759
+  },
+  {
+    "id": 169,
+    "name": "CFD Center",
+    "category": "university",
+    "latitude": 12.991742,
+    "longitude": 80.2277698
+  },
+  {
+    "id": 170,
+    "name": "Department of Engineering Design",
+    "category": "university",
+    "latitude": 12.9895387,
+    "longitude": 80.2265289
+  },
+  {
+    "id": 171,
+    "name": "Taramani Guest House",
+    "category": "yes",
+    "latitude": 12.986801,
+    "longitude": 80.2342488
+  },
+  {
+    "id": 172,
+    "name": "Vellalar Street",
+    "category": "campus_place",
+    "latitude": 12.9847749,
+    "longitude": 80.22823
+  },
+  {
+    "id": 173,
+    "name": "Dhandapani Street",
+    "category": "campus_place",
+    "latitude": 12.9845449,
+    "longitude": 80.2287741
+  },
+  {
+    "id": 174,
+    "name": "Eri Karai Street",
+    "category": "campus_place",
+    "latitude": 12.9826896,
+    "longitude": 80.2381735
+  },
+  {
+    "id": 175,
+    "name": "Rajaji Street",
+    "category": "campus_place",
+    "latitude": 12.9830927,
+    "longitude": 80.236352
+  },
+  {
+    "id": 176,
+    "name": "Ambedhkar Main Road",
+    "category": "campus_place",
+    "latitude": 12.9825001,
+    "longitude": 80.2327342
+  },
+  {
+    "id": 177,
+    "name": "Ambika Cross Street",
+    "category": "campus_place",
+    "latitude": 12.9849823,
+    "longitude": 80.230724
+  },
+  {
+    "id": 178,
+    "name": "Council of Scientific and Industrial Research - CSIR Taramani",
+    "category": "college",
+    "latitude": 12.9882163,
+    "longitude": 80.2446482
+  },
+  {
+    "id": 179,
+    "name": "MGR Street",
+    "category": "campus_place",
+    "latitude": 12.9867707,
+    "longitude": 80.2416145
+  },
+  {
+    "id": 180,
+    "name": "Way out only to IITM research Park",
+    "category": "campus_place",
+    "latitude": 12.9901374,
+    "longitude": 80.2416259
+  },
+  {
+    "id": 181,
+    "name": "IITM Research Park",
+    "category": "campus_place",
+    "latitude": 12.9908454,
+    "longitude": 80.2427657
+  },
+  {
+    "id": 182,
+    "name": "Way inside IITM RP",
+    "category": "campus_place",
+    "latitude": 12.990143,
+    "longitude": 80.2417293
+  },
+  {
+    "id": 183,
+    "name": "Kannagam Road",
+    "category": "campus_place",
+    "latitude": 12.9928961,
+    "longitude": 80.2420039
+  },
+  {
+    "id": 184,
+    "name": "IITM Research Park",
+    "category": "commercial",
+    "latitude": 12.9908079,
+    "longitude": 80.242364
+  },
+  {
+    "id": 185,
+    "name": "Fish Market",
+    "category": "campus_place",
+    "latitude": 12.9854814,
+    "longitude": 80.2311949
+  },
+  {
+    "id": 186,
+    "name": "Alumni Avenue",
+    "category": "campus_place",
+    "latitude": 12.9908056,
+    "longitude": 80.230521
+  },
+  {
+    "id": 187,
+    "name": "Way inside IITM RP",
+    "category": "campus_place",
+    "latitude": 12.9917707,
+    "longitude": 80.2432467
+  },
+  {
+    "id": 188,
+    "name": "Road to Krishna Gate, Hostels Krishna, Tapti and Brahmaputhra",
+    "category": "campus_place",
+    "latitude": 12.9860807,
+    "longitude": 80.2344922
+  },
+  {
+    "id": 189,
+    "name": "Market Road",
+    "category": "campus_place",
+    "latitude": 12.9972379,
+    "longitude": 80.2403903
+  },
+  {
+    "id": 190,
+    "name": "Jamuna Bus Stop",
+    "category": "campus_place",
+    "latitude": 12.9866278,
+    "longitude": 80.2385149
+  },
+  {
+    "id": 191,
+    "name": "Gandhi Road",
+    "category": "campus_place",
+    "latitude": 12.9860426,
+    "longitude": 80.2277156
+  },
+  {
+    "id": 192,
+    "name": "Thiruvalluvar Street",
+    "category": "campus_place",
+    "latitude": 12.9853346,
+    "longitude": 80.2297396
+  },
+  {
+    "id": 193,
+    "name": "Nehru Street",
+    "category": "campus_place",
+    "latitude": 12.9936735,
+    "longitude": 80.2424771
+  },
+  {
+    "id": 194,
+    "name": "Bajanai Koil 1st Street",
+    "category": "campus_place",
+    "latitude": 12.9930399,
+    "longitude": 80.2427437
+  },
+  {
+    "id": 195,
+    "name": "Sports Complex",
+    "category": "yes",
+    "latitude": 12.9867439,
+    "longitude": 80.233002
+  },
+  {
+    "id": 196,
+    "name": "Department of Biotechnology",
+    "category": "university",
+    "latitude": 12.989374,
+    "longitude": 80.2275941
+  },
+  {
+    "id": 197,
+    "name": "Tata Consultance Service, TCS",
+    "category": "commercial",
+    "latitude": 12.9825644,
+    "longitude": 80.2312125
+  },
+  {
+    "id": 198,
+    "name": "Internal Combustion (IC) Engines Laboratory",
+    "category": "university",
+    "latitude": 12.9920356,
+    "longitude": 80.2293619
+  },
+  {
+    "id": 199,
+    "name": "Heat Transfer and Thermal Power (HTTP) Lab",
+    "category": "university",
+    "latitude": 12.9920347,
+    "longitude": 80.2296426
+  },
+  {
+    "id": 200,
+    "name": "Primary Block",
+    "category": "school",
+    "latitude": 12.9929465,
+    "longitude": 80.2326073
+  },
+  {
+    "id": 201,
+    "name": "Madras Avenue",
+    "category": "campus_place",
+    "latitude": 12.998692,
+    "longitude": 80.2369891
+  },
+  {
+    "id": 202,
+    "name": "Kids Park",
+    "category": "campus_place",
+    "latitude": 12.9859442,
+    "longitude": 80.2298646
+  },
+  {
+    "id": 203,
+    "name": "SevaNagar 3rd Street",
+    "category": "campus_place",
+    "latitude": 12.9864818,
+    "longitude": 80.2294166
+  },
+  {
+    "id": 204,
+    "name": "SevaNagar 2nd Street",
+    "category": "campus_place",
+    "latitude": 12.9861002,
+    "longitude": 80.2293694
+  },
+  {
+    "id": 205,
+    "name": "Bonn Avenue",
+    "category": "campus_place",
+    "latitude": 12.9964548,
+    "longitude": 80.2366819
+  },
+  {
+    "id": 206,
+    "name": "Velachery Taluk Office",
+    "category": "yes",
+    "latitude": 12.986615,
+    "longitude": 80.2300812
+  },
+  {
+    "id": 207,
+    "name": "Market Road",
+    "category": "campus_place",
+    "latitude": 12.9972117,
+    "longitude": 80.2403903
+  },
+  {
+    "id": 208,
+    "name": "Market Road",
+    "category": "campus_place",
+    "latitude": 12.9973654,
+    "longitude": 80.24015
+  },
+  {
+    "id": 209,
+    "name": "1st Cross Road",
+    "category": "campus_place",
+    "latitude": 12.9937102,
+    "longitude": 80.2328313
+  },
+  {
+    "id": 210,
+    "name": "Madras Avenue",
+    "category": "campus_place",
+    "latitude": 12.9936995,
+    "longitude": 80.2334537
+  },
+  {
+    "id": 211,
+    "name": "GATE Office",
+    "category": "university",
+    "latitude": 12.9896486,
+    "longitude": 80.2268893
+  },
+  {
+    "id": 212,
+    "name": "Andalam avenue",
+    "category": "campus_place",
+    "latitude": 12.9868082,
+    "longitude": 80.2270088
+  },
+  {
+    "id": 213,
+    "name": "SevaNagar 4th Street",
+    "category": "campus_place",
+    "latitude": 12.9868866,
+    "longitude": 80.2290432
+  },
+  {
+    "id": 214,
+    "name": "Andalam avenue",
+    "category": "campus_place",
+    "latitude": 12.9863353,
+    "longitude": 80.22721
+  },
+  {
+    "id": 215,
+    "name": "Sony Nagar 3rd Street",
+    "category": "campus_place",
+    "latitude": 12.9869259,
+    "longitude": 80.2279644
+  },
+  {
+    "id": 216,
+    "name": "Advent christian conference of india",
+    "category": "place_of_worship",
+    "latitude": 12.9858832,
+    "longitude": 80.2260826
+  },
+  {
+    "id": 217,
+    "name": "Old Church building",
+    "category": "yes",
+    "latitude": 12.9859132,
+    "longitude": 80.2263715
+  },
+  {
+    "id": 218,
+    "name": "F3",
+    "category": "residential",
+    "latitude": 12.9974929,
+    "longitude": 80.237006
+  },
+  {
+    "id": 219,
+    "name": "C1-3",
+    "category": "yes",
+    "latitude": 12.9970596,
+    "longitude": 80.2383904
+  },
+  {
+    "id": 220,
+    "name": "C1-10",
+    "category": "yes",
+    "latitude": 12.9939606,
+    "longitude": 80.232417
+  },
+  {
+    "id": 221,
+    "name": "C1-2",
+    "category": "yes",
+    "latitude": 12.9970128,
+    "longitude": 80.2387672
+  },
+  {
+    "id": 222,
+    "name": "C1-01",
+    "category": "yes",
+    "latitude": 12.9976276,
+    "longitude": 80.2389764
+  },
+  {
+    "id": 223,
+    "name": "F1",
+    "category": "yes",
+    "latitude": 12.9981406,
+    "longitude": 80.23708
+  },
+  {
+    "id": 224,
+    "name": "D-3",
+    "category": "yes",
+    "latitude": 12.9935213,
+    "longitude": 80.2348715
+  },
+  {
+    "id": 225,
+    "name": "D-6",
+    "category": "yes",
+    "latitude": 12.9978142,
+    "longitude": 80.2394464
+  },
+  {
+    "id": 226,
+    "name": "B21&22",
+    "category": "yes",
+    "latitude": 12.994978,
+    "longitude": 80.238753
+  },
+  {
+    "id": 227,
+    "name": "D-7",
+    "category": "yes",
+    "latitude": 12.9981303,
+    "longitude": 80.2393666
+  },
+  {
+    "id": 228,
+    "name": "D-1",
+    "category": "yes",
+    "latitude": 12.9937077,
+    "longitude": 80.2346591
+  },
+  {
+    "id": 229,
+    "name": "D-10",
+    "category": "yes",
+    "latitude": 12.9951806,
+    "longitude": 80.2354939
+  },
+  {
+    "id": 230,
+    "name": "D-8",
+    "category": "yes",
+    "latitude": 12.9948855,
+    "longitude": 80.2353863
+  },
+  {
+    "id": 231,
+    "name": "D-11",
+    "category": "yes",
+    "latitude": 12.9951731,
+    "longitude": 80.2358168
+  },
+  {
+    "id": 232,
+    "name": "D-12",
+    "category": "yes",
+    "latitude": 12.995459,
+    "longitude": 80.2357617
+  },
+  {
+    "id": 233,
+    "name": "IITM Shopping Complex",
+    "category": "yes",
+    "latitude": 12.9969206,
+    "longitude": 80.2406188
+  },
+  {
+    "id": 234,
+    "name": "D-9",
+    "category": "yes",
+    "latitude": 12.994856,
+    "longitude": 80.2357036
+  },
+  {
+    "id": 235,
+    "name": "B17&18",
+    "category": "yes",
+    "latitude": 12.9954165,
+    "longitude": 80.2399859
+  },
+  {
+    "id": 236,
+    "name": "E1-20",
+    "category": "yes",
+    "latitude": 12.9955146,
+    "longitude": 80.2342407
+  },
+  {
+    "id": 237,
+    "name": "D14",
+    "category": "yes",
+    "latitude": 12.9981503,
+    "longitude": 80.2376822
+  },
+  {
+    "id": 238,
+    "name": "Ladies Club",
+    "category": "yes",
+    "latitude": 12.9981794,
+    "longitude": 80.2401319
+  },
+  {
+    "id": 239,
+    "name": "E1-22",
+    "category": "yes",
+    "latitude": 12.9938852,
+    "longitude": 80.231755
+  },
+  {
+    "id": 240,
+    "name": "E-11",
+    "category": "yes",
+    "latitude": 12.995045,
+    "longitude": 80.2345452
+  },
+  {
+    "id": 241,
+    "name": "E1-16",
+    "category": "yes",
+    "latitude": 12.9958206,
+    "longitude": 80.2346578
+  },
+  {
+    "id": 242,
+    "name": "E-8",
+    "category": "yes",
+    "latitude": 12.9942311,
+    "longitude": 80.2341991
+  },
+  {
+    "id": 243,
+    "name": "E-13",
+    "category": "yes",
+    "latitude": 12.9944706,
+    "longitude": 80.2339569
+  },
+  {
+    "id": 244,
+    "name": "G-2",
+    "category": "yes",
+    "latitude": 12.9971672,
+    "longitude": 80.2365617
+  },
+  {
+    "id": 245,
+    "name": "B13&14",
+    "category": "yes",
+    "latitude": 12.9950353,
+    "longitude": 80.2395356
+  },
+  {
+    "id": 246,
+    "name": "B8",
+    "category": "yes",
+    "latitude": 12.9972641,
+    "longitude": 80.2393469
+  },
+  {
+    "id": 247,
+    "name": "E1-17",
+    "category": "yes",
+    "latitude": 12.9956434,
+    "longitude": 80.2344258
+  },
+  {
+    "id": 248,
+    "name": "E-4",
+    "category": "yes",
+    "latitude": 12.994473,
+    "longitude": 80.2336796
+  },
+  {
+    "id": 249,
+    "name": "C-05",
+    "category": "yes",
+    "latitude": 12.9955037,
+    "longitude": 80.2363502
+  },
+  {
+    "id": 250,
+    "name": "E-5",
+    "category": "yes",
+    "latitude": 12.9947604,
+    "longitude": 80.2339193
+  },
+  {
+    "id": 251,
+    "name": "E1-2",
+    "category": "yes",
+    "latitude": 12.996916,
+    "longitude": 80.2361882
+  },
+  {
+    "id": 252,
+    "name": "C-04",
+    "category": "yes",
+    "latitude": 12.9950203,
+    "longitude": 80.2362291
+  },
+  {
+    "id": 253,
+    "name": "B15&16",
+    "category": "yes",
+    "latitude": 12.9952396,
+    "longitude": 80.2398157
+  },
+  {
+    "id": 254,
+    "name": "E1-14",
+    "category": "yes",
+    "latitude": 12.9959306,
+    "longitude": 80.2349803
+  },
+  {
+    "id": 255,
+    "name": "E1-19",
+    "category": "yes",
+    "latitude": 12.9954154,
+    "longitude": 80.2344473
+  },
+  {
+    "id": 256,
+    "name": "G-1",
+    "category": "yes",
+    "latitude": 12.9969981,
+    "longitude": 80.2365161
+  },
+  {
+    "id": 257,
+    "name": "D-15",
+    "category": "yes",
+    "latitude": 12.9939419,
+    "longitude": 80.2347615
+  },
+  {
+    "id": 258,
+    "name": "B1&2",
+    "category": "yes",
+    "latitude": 12.9958359,
+    "longitude": 80.2403011
+  },
+  {
+    "id": 259,
+    "name": "Z-3",
+    "category": "yes",
+    "latitude": 12.9952083,
+    "longitude": 80.2338869
+  },
+  {
+    "id": 260,
+    "name": "E1-18",
+    "category": "yes",
+    "latitude": 12.9955704,
+    "longitude": 80.2346915
+  },
+  {
+    "id": 261,
+    "name": "G1 Quarters",
+    "category": "yes",
+    "latitude": 12.9950251,
+    "longitude": 80.2336473
+  },
+  {
+    "id": 262,
+    "name": "B-10",
+    "category": "yes",
+    "latitude": 12.9936871,
+    "longitude": 80.2352267
+  },
+  {
+    "id": 263,
+    "name": "E1-9",
+    "category": "yes",
+    "latitude": 12.9961844,
+    "longitude": 80.2351408
+  },
+  {
+    "id": 264,
+    "name": "G-4",
+    "category": "yes",
+    "latitude": 12.9972057,
+    "longitude": 80.2368986
+  },
+  {
+    "id": 265,
+    "name": "Z-2",
+    "category": "yes",
+    "latitude": 12.9953252,
+    "longitude": 80.2341051
+  },
+  {
+    "id": 266,
+    "name": "B-4",
+    "category": "yes",
+    "latitude": 12.9946127,
+    "longitude": 80.2364421
+  },
+  {
+    "id": 267,
+    "name": "C7",
+    "category": "yes",
+    "latitude": 12.9965645,
+    "longitude": 80.2373999
+  },
+  {
+    "id": 268,
+    "name": "D-2",
+    "category": "yes",
+    "latitude": 12.9934778,
+    "longitude": 80.2346148
+  },
+  {
+    "id": 269,
+    "name": "E-2",
+    "category": "yes",
+    "latitude": 12.9938789,
+    "longitude": 80.2335752
+  },
+  {
+    "id": 270,
+    "name": "E1-10",
+    "category": "yes",
+    "latitude": 12.9960589,
+    "longitude": 80.2347697
+  },
+  {
+    "id": 271,
+    "name": "B9",
+    "category": "yes",
+    "latitude": 12.9974341,
+    "longitude": 80.2397361
+  },
+  {
+    "id": 272,
+    "name": "C-1",
+    "category": "yes",
+    "latitude": 12.9941157,
+    "longitude": 80.2359623
+  },
+  {
+    "id": 273,
+    "name": "E-6",
+    "category": "yes",
+    "latitude": 12.99482,
+    "longitude": 80.2342532
+  },
+  {
+    "id": 274,
+    "name": "E1-4",
+    "category": "yes",
+    "latitude": 12.9966636,
+    "longitude": 80.2359944
+  },
+  {
+    "id": 275,
+    "name": "E1-3",
+    "category": "yes",
+    "latitude": 12.9969679,
+    "longitude": 80.2358508
+  },
+  {
+    "id": 276,
+    "name": "MSQ1",
+    "category": "yes",
+    "latitude": 12.997972,
+    "longitude": 80.2369103
+  },
+  {
+    "id": 277,
+    "name": "E-12",
+    "category": "yes",
+    "latitude": 12.9942535,
+    "longitude": 80.2339109
+  },
+  {
+    "id": 278,
+    "name": "E-9",
+    "category": "yes",
+    "latitude": 12.9944601,
+    "longitude": 80.2344063
+  },
+  {
+    "id": 279,
+    "name": "E1-7",
+    "category": "yes",
+    "latitude": 12.9964647,
+    "longitude": 80.235383
+  },
+  {
+    "id": 280,
+    "name": "F5",
+    "category": "yes",
+    "latitude": 12.9973798,
+    "longitude": 80.2363356
+  },
+  {
+    "id": 281,
+    "name": "BE-24",
+    "category": "yes",
+    "latitude": 12.9944433,
+    "longitude": 80.2356852
+  },
+  {
+    "id": 282,
+    "name": "C8",
+    "category": "yes",
+    "latitude": 12.9965786,
+    "longitude": 80.2377427
+  },
+  {
+    "id": 283,
+    "name": "MRI/MRS",
+    "category": "yes",
+    "latitude": 12.9931514,
+    "longitude": 80.2310594
+  },
+  {
+    "id": 284,
+    "name": "B7&8",
+    "category": "yes",
+    "latitude": 12.9954818,
+    "longitude": 80.2393379
+  },
+  {
+    "id": 285,
+    "name": "B11&12",
+    "category": "yes",
+    "latitude": 12.9948634,
+    "longitude": 80.2393206
+  },
+  {
+    "id": 286,
+    "name": "G-3",
+    "category": "yes",
+    "latitude": 12.9972296,
+    "longitude": 80.2367313
+  },
+  {
+    "id": 287,
+    "name": "D-5",
+    "category": "yes",
+    "latitude": 12.9938751,
+    "longitude": 80.2349598
+  },
+  {
+    "id": 288,
+    "name": "Z-1",
+    "category": "yes",
+    "latitude": 12.9952764,
+    "longitude": 80.2342405
+  },
+  {
+    "id": 289,
+    "name": "E-3",
+    "category": "yes",
+    "latitude": 12.9942394,
+    "longitude": 80.2336396
+  },
+  {
+    "id": 290,
+    "name": "E1-21",
+    "category": "yes",
+    "latitude": 12.9939452,
+    "longitude": 80.2320367
+  },
+  {
+    "id": 291,
+    "name": "B-1",
+    "category": "yes",
+    "latitude": 12.9933474,
+    "longitude": 80.2356152
+  },
+  {
+    "id": 292,
+    "name": "E1-6",
+    "category": "yes",
+    "latitude": 12.9964358,
+    "longitude": 80.2356727
+  },
+  {
+    "id": 293,
+    "name": "C-3",
+    "category": "yes",
+    "latitude": 12.9941225,
+    "longitude": 80.2355242
+  },
+  {
+    "id": 294,
+    "name": "E-10",
+    "category": "yes",
+    "latitude": 12.9946961,
+    "longitude": 80.2346182
+  },
+  {
+    "id": 295,
+    "name": "BW-25",
+    "category": "yes",
+    "latitude": 12.9944817,
+    "longitude": 80.2354545
+  },
+  {
+    "id": 296,
+    "name": "E1-8",
+    "category": "yes",
+    "latitude": 12.9961903,
+    "longitude": 80.2354388
+  },
+  {
+    "id": 297,
+    "name": "E1-15",
+    "category": "yes",
+    "latitude": 12.9957614,
+    "longitude": 80.2349174
+  },
+  {
+    "id": 298,
+    "name": "B-2",
+    "category": "yes",
+    "latitude": 12.9938004,
+    "longitude": 80.2357285
+  },
+  {
+    "id": 299,
+    "name": "D-5",
+    "category": "yes",
+    "latitude": 12.9942695,
+    "longitude": 80.2350364
+  },
+  {
+    "id": 300,
+    "name": "SSQ1",
+    "category": "yes",
+    "latitude": 12.9977599,
+    "longitude": 80.2366236
+  },
+  {
+    "id": 301,
+    "name": "D13",
+    "category": "yes",
+    "latitude": 12.9981493,
+    "longitude": 80.2374161
+  },
+  {
+    "id": 302,
+    "name": "Directors Quarters",
+    "category": "yes",
+    "latitude": 12.9927822,
+    "longitude": 80.235087
+  },
+  {
+    "id": 303,
+    "name": "B3&4",
+    "category": "yes",
+    "latitude": 12.9958574,
+    "longitude": 80.239835
+  },
+  {
+    "id": 304,
+    "name": "Maintanence Office/Telephone Exchange",
+    "category": "yes",
+    "latitude": 12.9973479,
+    "longitude": 80.2405658
+  },
+  {
+    "id": 305,
+    "name": "B9&10",
+    "category": "yes",
+    "latitude": 12.9952922,
+    "longitude": 80.2391243
+  },
+  {
+    "id": 306,
+    "name": "C-06",
+    "category": "yes",
+    "latitude": 12.9958022,
+    "longitude": 80.2361826
+  },
+  {
+    "id": 307,
+    "name": "E1-1",
+    "category": "yes",
+    "latitude": 12.9971689,
+    "longitude": 80.2360742
+  },
+  {
+    "id": 308,
+    "name": "G7 Block",
+    "category": "yes",
+    "latitude": 12.9988846,
+    "longitude": 80.2379031
+  },
+  {
+    "id": 309,
+    "name": "C1-4",
+    "category": "yes",
+    "latitude": 12.9968357,
+    "longitude": 80.2380582
+  },
+  {
+    "id": 310,
+    "name": "G5 Block",
+    "category": "yes",
+    "latitude": 12.9985768,
+    "longitude": 80.2378361
+  },
+  {
+    "id": 311,
+    "name": "E-7",
+    "category": "yes",
+    "latitude": 12.9938564,
+    "longitude": 80.2340263
+  },
+  {
+    "id": 312,
+    "name": "B19&20",
+    "category": "yes",
+    "latitude": 12.9948778,
+    "longitude": 80.2386147
+  },
+  {
+    "id": 313,
+    "name": "F4",
+    "category": "yes",
+    "latitude": 12.9975894,
+    "longitude": 80.2365781
+  },
+  {
+    "id": 314,
+    "name": "Taramani",
+    "category": "bus_station",
+    "latitude": 12.9855115,
+    "longitude": 80.2405569
+  },
+  {
+    "id": 315,
+    "name": "Quarter",
+    "category": "yes",
+    "latitude": 12.9879725,
+    "longitude": 80.2354463
+  },
+  {
+    "id": 316,
+    "name": "Quarter",
+    "category": "yes",
+    "latitude": 12.9880784,
+    "longitude": 80.2360109
+  },
+  {
+    "id": 317,
+    "name": "Nilgiri Mess",
+    "category": "restaurant",
+    "latitude": 12.984345,
+    "longitude": 80.2325138
+  },
+  {
+    "id": 318,
+    "name": "Warden Quarters",
+    "category": "yes",
+    "latitude": 12.9880661,
+    "longitude": 80.2364205
+  },
+  {
+    "id": 319,
+    "name": "NCC Building",
+    "category": "yes",
+    "latitude": 12.9879027,
+    "longitude": 80.2350387
+  },
+  {
+    "id": 320,
+    "name": "IITM Research Park MLCP",
+    "category": "parking",
+    "latitude": 12.9902254,
+    "longitude": 80.2421316
+  },
+  {
+    "id": 321,
+    "name": "Andalam avenue",
+    "category": "campus_place",
+    "latitude": 12.9865994,
+    "longitude": 80.2269713
+  },
+  {
+    "id": 322,
+    "name": "Road near Drainage, Kanagam Road",
+    "category": "campus_place",
+    "latitude": 12.9896434,
+    "longitude": 80.242072
+  },
+  {
+    "id": 323,
+    "name": "Tea shop",
+    "category": "cafe",
+    "latitude": 12.989517,
+    "longitude": 80.2416551
+  },
+  {
+    "id": 324,
+    "name": "Natarajan Street",
+    "category": "campus_place",
+    "latitude": 12.9858838,
+    "longitude": 80.2317676
+  },
+  {
+    "id": 325,
+    "name": "New Colony Main Road",
+    "category": "campus_place",
+    "latitude": 12.9829515,
+    "longitude": 80.2315106
+  },
+  {
+    "id": 326,
+    "name": "Kabali Street",
+    "category": "campus_place",
+    "latitude": 12.9850813,
+    "longitude": 80.2312838
+  },
+  {
+    "id": 327,
+    "name": "Subramaniyan Street",
+    "category": "campus_place",
+    "latitude": 12.9850206,
+    "longitude": 80.2292092
+  },
+  {
+    "id": 328,
+    "name": "Parameshwar Street",
+    "category": "campus_place",
+    "latitude": 12.9845925,
+    "longitude": 80.2291829
+  },
+  {
+    "id": 329,
+    "name": "Bharathiyar Street",
+    "category": "campus_place",
+    "latitude": 12.9840027,
+    "longitude": 80.2313741
+  },
+  {
+    "id": 330,
+    "name": "New Colony 2nd Cross Street",
+    "category": "campus_place",
+    "latitude": 12.9835107,
+    "longitude": 80.2311146
+  },
+  {
+    "id": 331,
+    "name": "New Colony 3rd Main Road",
+    "category": "campus_place",
+    "latitude": 12.982979,
+    "longitude": 80.2335091
+  },
+  {
+    "id": 332,
+    "name": "Pillaiyar Koil Street",
+    "category": "campus_place",
+    "latitude": 12.984482,
+    "longitude": 80.2393157
+  },
+  {
+    "id": 333,
+    "name": "Shanti 1st Cross Street",
+    "category": "campus_place",
+    "latitude": 12.9836361,
+    "longitude": 80.2281465
+  },
+  {
+    "id": 334,
+    "name": "New Colony 2nd Main Road",
+    "category": "campus_place",
+    "latitude": 12.9830233,
+    "longitude": 80.2322547
+  },
+  {
+    "id": 335,
+    "name": "New Colony 2nd Main Road",
+    "category": "campus_place",
+    "latitude": 12.9825179,
+    "longitude": 80.2321836
+  },
+  {
+    "id": 336,
+    "name": "New Colony 3rd Street",
+    "category": "campus_place",
+    "latitude": 12.9828226,
+    "longitude": 80.2324144
+  },
+  {
+    "id": 337,
+    "name": "New Colony 5th Street",
+    "category": "campus_place",
+    "latitude": 12.9829568,
+    "longitude": 80.2319338
+  },
+  {
+    "id": 338,
+    "name": "Tamirabarani Street",
+    "category": "campus_place",
+    "latitude": 12.9820394,
+    "longitude": 80.2344278
+  },
+  {
+    "id": 339,
+    "name": "Campus Cafe",
+    "category": "cafe",
+    "latitude": 12.9925225,
+    "longitude": 80.2307106
+  },
+  {
+    "id": 340,
+    "name": "Natarajan Street",
+    "category": "campus_place",
+    "latitude": 12.9866399,
+    "longitude": 80.2319831
+  },
+  {
+    "id": 341,
+    "name": "New Colony 3rd Main Road",
+    "category": "campus_place",
+    "latitude": 12.9830995,
+    "longitude": 80.2325381
+  },
+  {
+    "id": 342,
+    "name": "New Colony 3rd Main Road",
+    "category": "campus_place",
+    "latitude": 12.9832968,
+    "longitude": 80.2319156
+  },
+  {
+    "id": 343,
+    "name": "Ayodhya Colony (Gally)",
+    "category": "campus_place",
+    "latitude": 12.9834696,
+    "longitude": 80.230744
+  },
+  {
+    "id": 344,
+    "name": "Himalaya Lawns",
+    "category": "campus_place",
+    "latitude": 12.9867696,
+    "longitude": 80.2360231
+  },
+  {
+    "id": 345,
+    "name": "Appalang Kulam",
+    "category": "campus_place",
+    "latitude": 12.9903325,
+    "longitude": 80.2243955
+  },
+  {
+    "id": 346,
+    "name": "Open air Stage",
+    "category": "theatre",
+    "latitude": 12.9856918,
+    "longitude": 80.2286076
+  },
+  {
+    "id": 347,
+    "name": "Refrigeration and Airconditioning Lab",
+    "category": "university",
+    "latitude": 12.9927877,
+    "longitude": 80.2291766
+  },
+  {
+    "id": 348,
+    "name": "Thermodynamics and Combustion Engines Laboratory",
+    "category": "university",
+    "latitude": 12.992877,
+    "longitude": 80.2294761
+  },
+  {
+    "id": 349,
+    "name": "Gas Dynamics Lab",
+    "category": "university",
+    "latitude": 12.9930008,
+    "longitude": 80.2289451
+  },
+  {
+    "id": 350,
+    "name": "Rarified Gas Dynamics Lab",
+    "category": "university",
+    "latitude": 12.9927341,
+    "longitude": 80.2287782
+  },
+  {
+    "id": 351,
+    "name": "IIT Madras Swimming Pool",
+    "category": "swimming_pool",
+    "latitude": 12.9888076,
+    "longitude": 80.236702
+  },
+  {
+    "id": 352,
+    "name": "Open Air Theater",
+    "category": "theatre",
+    "latitude": 12.9889597,
+    "longitude": 80.233641
+  },
+  {
+    "id": 353,
+    "name": "Central Lecture Theater (CLT)",
+    "category": "theatre",
+    "latitude": 12.9895436,
+    "longitude": 80.2319801
+  },
+  {
+    "id": 354,
+    "name": "Humanities and Social Sciences Block (HSB)",
+    "category": "university",
+    "latitude": 12.99015,
+    "longitude": 80.2320389
+  },
+  {
+    "id": 355,
+    "name": "Department of Physics",
+    "category": "university",
+    "latitude": 12.9889221,
+    "longitude": 80.2320882
+  },
+  {
+    "id": 356,
+    "name": "Central Electronics Centre (CEC)",
+    "category": "university",
+    "latitude": 12.9887376,
+    "longitude": 80.2312069
+  },
+  {
+    "id": 357,
+    "name": "Cafe Coffee Day;Higginbotham's",
+    "category": "cafe",
+    "latitude": 12.9913096,
+    "longitude": 80.2342411
+  },
+  {
+    "id": 358,
+    "name": "Black Buck Habitat",
+    "category": "campus_place",
+    "latitude": 12.9872305,
+    "longitude": 80.2368101
+  },
+  {
+    "id": 359,
+    "name": "Industry-Academia Bridge",
+    "category": "campus_place",
+    "latitude": 12.9893116,
+    "longitude": 80.24146
+  },
+  {
+    "id": 360,
+    "name": "IITM Research Park Phase 2",
+    "category": "yes",
+    "latitude": 12.9907324,
+    "longitude": 80.2431614
+  },
+  {
+    "id": 361,
+    "name": "Way inside IITM RP",
+    "category": "campus_place",
+    "latitude": 12.9900082,
+    "longitude": 80.2425434
+  },
+  {
+    "id": 362,
+    "name": "IITM RP Kanagam Gate",
+    "category": "campus_place",
+    "latitude": 12.9908619,
+    "longitude": 80.2417906
+  },
+  {
+    "id": 363,
+    "name": "Agasthiyar Street",
+    "category": "campus_place",
+    "latitude": 12.9836431,
+    "longitude": 80.2376609
+  },
+  {
+    "id": 364,
+    "name": "CMWSSB Division 180",
+    "category": "campus_place",
+    "latitude": 12.987258,
+    "longitude": 80.2445055
+  },
+  {
+    "id": 365,
+    "name": "CMWSSB Division 179",
+    "category": "campus_place",
+    "latitude": 12.977351,
+    "longitude": 80.2261185
+  },
+  {
+    "id": 366,
+    "name": "CMWSSB Division 174",
+    "category": "campus_place",
+    "latitude": 12.99744,
+    "longitude": 80.2254515
+  },
+  {
+    "id": 367,
+    "name": "Rocket & Missile Lab",
+    "category": "commercial",
+    "latitude": 12.9927285,
+    "longitude": 80.2280404
+  },
+  {
+    "id": 368,
+    "name": "Propellant Combustion",
+    "category": "yes",
+    "latitude": 12.992678,
+    "longitude": 80.2274534
+  },
+  {
+    "id": 369,
+    "name": "CFD HTML Annex",
+    "category": "yes",
+    "latitude": 12.99272,
+    "longitude": 80.2276227
+  },
+  {
+    "id": 370,
+    "name": "Building Science Block (BSB)",
+    "category": "university",
+    "latitude": 12.9896701,
+    "longitude": 80.2293211
+  },
+  {
+    "id": 371,
+    "name": "Department of Computer Science and Engineering",
+    "category": "university",
+    "latitude": 12.9890295,
+    "longitude": 80.2295546
+  },
+  {
+    "id": 372,
+    "name": "Quark Canteen",
+    "category": "restaurant",
+    "latitude": 12.9854624,
+    "longitude": 80.2364834
+  },
+  {
+    "id": 373,
+    "name": "Mechanical Science Block (MSB)",
+    "category": "university",
+    "latitude": 12.9904515,
+    "longitude": 80.230679
+  },
+  {
+    "id": 374,
+    "name": "Classroom Complex (CRC)",
+    "category": "university",
+    "latitude": 12.9900727,
+    "longitude": 80.2307047
+  },
+  {
+    "id": 375,
+    "name": "Periyar Street",
+    "category": "campus_place",
+    "latitude": 12.9867498,
+    "longitude": 80.2413141
+  },
+  {
+    "id": 376,
+    "name": "Kokilam Street",
+    "category": "campus_place",
+    "latitude": 12.9838297,
+    "longitude": 80.2291838
+  },
+  {
+    "id": 377,
+    "name": "Vinayagar Street",
+    "category": "campus_place",
+    "latitude": 12.9834001,
+    "longitude": 80.2296639
+  },
+  {
+    "id": 378,
+    "name": "Vinayagar Street",
+    "category": "campus_place",
+    "latitude": 12.9845345,
+    "longitude": 80.2296464
+  },
+  {
+    "id": 379,
+    "name": "Alumni Avenue",
+    "category": "campus_place",
+    "latitude": 12.9889169,
+    "longitude": 80.225437
+  },
+  {
+    "id": 380,
+    "name": "Prime Mart",
+    "category": "yes",
+    "latitude": 12.9875797,
+    "longitude": 80.2378174
+  },
+  {
+    "id": 381,
+    "name": "Ma. Po. C. Street",
+    "category": "campus_place",
+    "latitude": 12.9833986,
+    "longitude": 80.2377416
+  },
+  {
+    "id": 382,
+    "name": "Kannagam Road",
+    "category": "campus_place",
+    "latitude": 12.9865472,
+    "longitude": 80.2409334
+  },
+  {
+    "id": 383,
+    "name": "Kannagam Road",
+    "category": "campus_place",
+    "latitude": 12.988503,
+    "longitude": 80.2412751
+  },
+  {
+    "id": 384,
+    "name": "Ambika Cross Street",
+    "category": "campus_place",
+    "latitude": 12.9850042,
+    "longitude": 80.230382
+  },
+  {
+    "id": 385,
+    "name": "Chera",
+    "category": "yes",
+    "latitude": 12.9949747,
+    "longitude": 80.2365799
+  },
+  {
+    "id": 386,
+    "name": "Chola",
+    "category": "yes",
+    "latitude": 12.995383,
+    "longitude": 80.2369361
+  },
+  {
+    "id": 387,
+    "name": "Pandiya",
+    "category": "yes",
+    "latitude": 12.9961605,
+    "longitude": 80.2375899
+  },
+  {
+    "id": 388,
+    "name": "Sewage Treatment Plant",
+    "category": "campus_place",
+    "latitude": 12.9892573,
+    "longitude": 80.2405333
+  },
+  {
+    "id": 389,
+    "name": "Materials Science Research Centre (MSRC), IIT Madras",
+    "category": "yes",
+    "latitude": 12.9894862,
+    "longitude": 80.2312084
+  },
+  {
+    "id": 390,
+    "name": "Elango Street",
+    "category": "campus_place",
+    "latitude": 12.9828622,
+    "longitude": 80.2356843
+  },
+  {
+    "id": 391,
+    "name": "4th Cross Street",
+    "category": "campus_place",
+    "latitude": 12.9957127,
+    "longitude": 80.2419814
+  },
+  {
+    "id": 392,
+    "name": "Andalam avenue",
+    "category": "campus_place",
+    "latitude": 12.9866672,
+    "longitude": 80.2264761
+  },
+  {
+    "id": 393,
+    "name": "E1-5",
+    "category": "yes",
+    "latitude": 12.9967383,
+    "longitude": 80.2356977
+  },
+  {
+    "id": 394,
+    "name": "Impact Testing Lab",
+    "category": "yes",
+    "latitude": 12.9925446,
+    "longitude": 80.2274355
+  },
+  {
+    "id": 395,
+    "name": "MSQ2",
+    "category": "yes",
+    "latitude": 12.9976932,
+    "longitude": 80.2369592
+  },
+  {
+    "id": 396,
+    "name": "B5&6",
+    "category": "yes",
+    "latitude": 12.9956812,
+    "longitude": 80.2396341
+  },
+  {
+    "id": 397,
+    "name": "Tank of 1974",
+    "category": "campus_place",
+    "latitude": 12.9860044,
+    "longitude": 80.2380652
+  },
+  {
+    "id": 398,
+    "name": "UG Sump",
+    "category": "yes",
+    "latitude": 12.9862054,
+    "longitude": 80.2398784
+  },
+  {
+    "id": 399,
+    "name": "PG Senapathy Centre",
+    "category": "yes",
+    "latitude": 12.9890968,
+    "longitude": 80.2290049
+  },
+  {
+    "id": 400,
+    "name": "Coconut Plantation",
+    "category": "campus_place",
+    "latitude": 12.9876477,
+    "longitude": 80.240177
+  },
+  {
+    "id": 401,
+    "name": "S Ranganathan Building",
+    "category": "university",
+    "latitude": 12.9911677,
+    "longitude": 80.2290677
+  },
+  {
+    "id": 402,
+    "name": "mummy daddy andhra mess",
+    "category": "restaurant",
+    "latitude": 12.984207,
+    "longitude": 80.2389513
+  },
+  {
+    "id": 403,
+    "name": "sri naagammal temple",
+    "category": "place_of_worship",
+    "latitude": 12.9861105,
+    "longitude": 80.2410393
+  },
+  {
+    "id": 404,
+    "name": "Nehru Street",
+    "category": "campus_place",
+    "latitude": 12.9919066,
+    "longitude": 80.2418255
+  },
+  {
+    "id": 405,
+    "name": "Gajendra Circle",
+    "category": "campus_place",
+    "latitude": 12.9915406,
+    "longitude": 80.2337186
+  },
+  {
+    "id": 406,
+    "name": "Central Lecture Theatre",
+    "category": "yes",
+    "latitude": 12.9896174,
+    "longitude": 80.2320586
+  },
+  {
+    "id": 407,
+    "name": "Alumni Avenue",
+    "category": "campus_place",
+    "latitude": 12.9901829,
+    "longitude": 80.2276931
+  },
+  {
+    "id": 408,
+    "name": "Road to IIT Madras Research Park Gate",
+    "category": "campus_place",
+    "latitude": 12.9899375,
+    "longitude": 80.2415687
+  },
+  {
+    "id": 409,
+    "name": "Road to IIT Madras Research Park Gate",
+    "category": "campus_place",
+    "latitude": 12.9896907,
+    "longitude": 80.2415326
+  },
+  {
+    "id": 410,
+    "name": "Central Library",
+    "category": "library",
+    "latitude": 12.9909677,
+    "longitude": 80.2339604
+  },
+  {
+    "id": 411,
+    "name": "Hall 2",
+    "category": "campus_place",
+    "latitude": 12.9918351,
+    "longitude": 80.2323129
+  },
+  {
+    "id": 412,
+    "name": "T.T. Jagannathan Auditorium",
+    "category": "conference_centre",
+    "latitude": 12.9919314,
+    "longitude": 80.232006
+  },
+  {
+    "id": 413,
+    "name": "Hall 3",
+    "category": "campus_place",
+    "latitude": 12.991617,
+    "longitude": 80.2320577
+  },
+  {
+    "id": 414,
+    "name": "Dining Hall",
+    "category": "campus_place",
+    "latitude": 12.9920634,
+    "longitude": 80.2321458
+  }
+]

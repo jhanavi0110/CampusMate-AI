@@ -1,0 +1,11 @@
+
+streamlit
+streamlit-folium
+folium
+pandas
+qrcode[pil]
+Pillow
+bcrypt
+networkx
+osmnx
+google-genai
